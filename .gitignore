@@ -39,6 +39,3 @@ load_sql.py
 # output files
 output/
 !output_masked/
-!data_masked.xlsx
-!journal_flagged_masked.xlsx
-!journal_import_masked.xlsx
