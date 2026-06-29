@@ -1,3 +1,5 @@
+# https://developer-docs.amazon.com/sp-api/reference/getorder
+
 from pydantic import BaseModel
 
 class Order(BaseModel):
